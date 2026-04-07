@@ -1,0 +1,49 @@
+#  _____          _____ _______ _    _ _____ _____ ____   _____
+# |  __ \        / ____|__   __| |  | |  __ \_   _/ __ \ / ____|
+# | |  | |______| (___    | |  | |  | | |  | || || |  | | (___
+# | |  | |______|\___ \   | |  | |  | | |  | || || |  | |\___ \
+# | |__| |      ____) |  | |  | |__| | |__| |_| || |__| |____) |
+# |_____/      |_____/   |_|   \____/|_____/_____\____/|_____/
+
+settings:
+  enabled: true
+  prefix: "&#22FF00&lKIT &r&7» "
+  error-color: "&x&F&F&0&0&0&0"
+  success-color: "&x&0&0&F&F&1&1"
+  gui-title: "&8Kit Menü"
+  preview-title: "&8Vorschau: %kit%"
+
+messages:
+  no-permission: "Du hast keine Berechtigung für dieses Kit!"
+  cooldown: "Warte noch %time%!"
+  no-space: "Nicht genug Platz! Du brauchst %slots% freie Slots."
+  kit-received: "Kit '%kit%' erfolgreich erhalten!"
+  kit-created: "Kit '%kit%' auf Slot %slot% erstellt!"
+  kit-saved: "Kit-Items, Rüstung & Offhand gespeichert!"
+  kit-deleted: "Kit '%kit%' wurde erfolgreich gelöscht!"
+  kit-not-found: "Dieses Kit existiert nicht!"
+  system-on: "Das Kit-System wurde &aaktiviert!"
+  system-off: "Das Kit-System wurde &cdeaktiviert!"
+  system-disabled: "Das Kit-System ist zurzeit deaktiviert!"
+  reload: "Plugin-Konfiguration wurde neu geladen!"
+
+gui:
+  back-button: "&c« &lZurück zum Menü"
+  back-lore: "&7Klicke, um zur Auswahl zu gelangen"
+  info-lore: "&7Hier siehst du den Inhalt des Kits."
+  no-armor: "&cKein(e) %part%"
+
+kits:
+  starter:
+    slot: 13
+    display-name: "&#22FF00&lStarter Kit"
+    permission: "ddkits.kit.starter"
+    material: GRAY_CANDLE
+    cooldown: 3600
+    lore:
+      - "&7Hole dir deine Startausrüstung."
+      - "&8Linksklick: &aAbholen"
+      - "&8Rechtsklick: &6Vorschau"
+      - ""
+      - "&8Cooldown: &f%cooldown%"
+    items: []

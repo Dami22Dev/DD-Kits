@@ -1,0 +1,24 @@
+name: DDKits
+version: 1.0
+main: de.dami22.dDKits.DDKits
+api-version: 1.21
+author: D-Studios
+description: Ein hochmodernes Kit-System mit visueller Vorschau und In-Game Management.
+folia-supported: true
+
+commands:
+  kit:
+    description: Hauptbefehl für das Kit-System.
+    usage: /kit [name/reload/create/on/off/save]
+    aliases: [kits, ddkits]
+
+permissions:
+  ddkits.admin:
+    description: Erlaubt den Zugriff auf alle Admin-Funktionen (reload, create, save, on/off).
+    default: op
+  ddkits.bypass:
+    description: Erlaubt es, Kit-Cooldowns zu ignorieren.
+    default: false
+  ddkits.kit.*:
+    description: Erlaubt den Zugriff auf alle Kits.
+    default: false
